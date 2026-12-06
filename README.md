@@ -1,8 +1,23 @@
+# Company.PL — Company Management System
+
+ASP.NET Core MVC app built on **N-Tier architecture** (Presentation / Business Logic / Data Access) with EF Core, SQL Server, AutoMapper and ASP.NET Core Identity login. Departments and employees with full CRUD.
+
+**▶ Live demo:** https://companypl-demo-production.up.railway.app/
+Demo login: `demo@example.com` / `Demo@123`
+
+*The demo runs on SQLite with fictional data so it can live on free hosting; the project itself uses SQL Server.*
+
+![Departments directory in the live demo](2-departments.png)
+
+**Stack:** C# · ASP.NET Core MVC · Entity Framework Core · SQL Server · ASP.NET Core Identity · AutoMapper · Repository + Unit of Work
+
+---
+
 # 📖 Project Overview  
 **Company.PL** is a layered ASP.NET Core MVC application designed using the **N-Tier Architecture** pattern.  
 The solution separates responsibilities into three main layers: **Presentation Layer (PL)**, **Business Logic Layer (BLL)**, and **Data Access Layer (DAL)**.  
 
-This design ensures **separation of concerns**, making the application easier to maintain, extend, and test.  
+This design ensures **separation of concerns**, making the application easier to maintain, extend and test.  
 
 ---
 
@@ -22,6 +37,7 @@ This design ensures **separation of concerns**, making the application easier to
 - **DTOs & Mapping**: Clean separation between domain entities and presentation models using AutoMapper.  
 - **Repositories**: Generic and specific repositories for data access.  
 - **EF Core Persistence**: Configurations, migrations, and DbContext for relational mapping.  
+- **Identity login**: ASP.NET Core Identity with cookie authentication; controllers are behind `[Authorize]`.  
 - **MVC Pattern**: Presentation layer follows ASP.NET Core MVC principles for structured UI and controller logic.  
 - **Separation of Concerns**: Each layer has a dedicated responsibility, following N-Tier principles.  
 
@@ -29,7 +45,7 @@ This design ensures **separation of concerns**, making the application easier to
 
 # 🚀 Future Improvements  
 
-- Add authentication & role-based access.  
+- Role-based permissions per module.  
 - Implement reporting & analytics.  
 - Enhance UI with modern front-end frameworks.  
 - Extend services for advanced business logic.
